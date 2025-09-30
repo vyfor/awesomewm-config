@@ -1,0 +1,7 @@
+require 'config.defaults'
+require 'config.autostart'
+require 'config.layouts'
+require 'config.tags'
+require 'config.keys'
+require 'config.behaviour'
+require 'config.rules'
